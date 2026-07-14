@@ -1,0 +1,15 @@
+[project]
+name = "egyptian-subtitle-generator"
+version = "0.1.0"
+description = "Generate natural English subtitles for Egyptian Arabic movies."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

@@ -1,0 +1,4 @@
+[server]
+# Streamlit's default upload limit is 200 MB. This raises it to 20 GB for
+# full-length movie files. Increase or lower as needed for your machine.
+maxUploadSize = 20480
